@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "MallQuest AR — The Manhattan Edit",
+  "name": "MallQuest AR — Hunt explorer",
   "short_name": "MallQuest AR",
-  "description": "Independent marker-based Macy's concept. No real rewards.",
+  "description": "Enter a code or scan a QR to choose a bundled demo hunt. No real rewards.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
