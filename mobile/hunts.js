@@ -1,4 +1,4 @@
-import {restoreRun} from './model.js';
+import {restoreRun} from './image-game.js';
 
 export const JOIN_BASE='https://srdjan-ethernal.github.io/mallquest-ai-demo/mobile/';
 // Treat QR data as a selector, never as executable content or a navigation target.
