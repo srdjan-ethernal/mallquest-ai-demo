@@ -1,4 +1,4 @@
-# MallQuest AI — public demo guide
+# AR Advanture — public demo guide
 
 AI first. Real-world wonder.
 
@@ -16,7 +16,7 @@ The optional camera souvenir is a 2D overlay, not world-tracked AR. Camera acces
 
 ## Storage and privacy
 
-Campaigns, progress and referral drafts stay in this browser's localStorage, not a server account. Export a JSON backup if needed. Do not enter confidential contacts into a public demonstration. Share links contain the full campaign content; anyone with a copy can read it. Clearing browser storage removes local work. This hosted demo does not use tracking pixels, external fonts, AI APIs or service-worker caching. GitHub serves the site and may process ordinary hosting requests under its own policies.
+Campaigns, progress and referral drafts stay in this browser's localStorage, not a server account. Export a JSON backup if needed. Do not enter confidential contacts into a public demonstration. Share links contain the full campaign content; anyone with a copy can read it. Clearing browser storage removes local work. This workspace demo does not use tracking pixels, external fonts, AI APIs or service-worker caching. The separate mobile PWA caches only its own app shell and printable marker kit. The reference video connects to YouTube only when played. GitHub serves the site and may process ordinary hosting requests under its own policies.
 
 ## Proposed commercial offer
 

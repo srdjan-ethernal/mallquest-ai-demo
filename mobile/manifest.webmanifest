@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "MallQuest AR — Hunt explorer",
-  "short_name": "MallQuest AR",
+  "name": "AR Advanture — Hunt explorer",
+  "short_name": "AR Advanture",
   "description": "Enter a code or scan a QR to choose a bundled demo hunt. No real rewards.",
   "start_url": "./",
   "scope": "./",

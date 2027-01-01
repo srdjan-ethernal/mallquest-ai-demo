@@ -4,7 +4,7 @@ export function markerGrid(id){
   if(!Number.isInteger(id)||id<0||id>=PAYLOADS.length)throw Error('Unknown marker');
   return Array.from({length:6},(_,y)=>Array.from({length:6},(_,x)=>x===0||y===0||x===5||y===5?1:Number(PAYLOADS[id][(y-1)*4+x-1])));
 }
-export function markerSVG(id){const g=markerGrid(id);return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880"><rect width="800" height="880" fill="white"/><g transform="translate(100 100)">${g.flatMap((r,y)=>r.map((v,x)=>v?`<rect x="${x*100}" y="${y*100}" width="100" height="100" fill="black"/>`:'')).join('')}</g><text x="400" y="778" text-anchor="middle" font-family="Arial" font-size="26" fill="black">MALLQUEST / MQ-0${id+1}</text><text x="400" y="820" text-anchor="middle" font-family="Arial" font-size="18" fill="black">Independent concept marker. Not installed at Macy's.</text></svg>`;}
+export function markerSVG(id){const g=markerGrid(id);return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880"><rect width="800" height="880" fill="white"/><g transform="translate(100 100)">${g.flatMap((r,y)=>r.map((v,x)=>v?`<rect x="${x*100}" y="${y*100}" width="100" height="100" fill="black"/>`:'')).join('')}</g><text x="400" y="778" text-anchor="middle" font-family="Arial" font-size="26" fill="black">AR ADVANTURE / MQ-0${id+1}</text><text x="400" y="820" text-anchor="middle" font-family="Arial" font-size="18" fill="black">Independent concept marker. Not installed at Macy's.</text></svg>`;}
 export function homography(corners){
   const source=[[0,0],[1,0],[1,1],[0,1]],a=[];
   for(let i=0;i<4;i++){const [x,y]=source[i],[u,v]=corners[i];a.push([x,y,1,0,0,0,-u*x,-u*y,u],[0,0,0,x,y,1,-v*x,-v*y,v]);}
