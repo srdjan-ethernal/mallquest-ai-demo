@@ -114,6 +114,7 @@ document.addEventListener('click',async e=>{
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&scanMode){stopCamera();render();toast(t('Camera stopped. Resume when ready; the run clock continues.','Kamera je ugašena. Nastavi kada želiš; vreme i dalje teče.'));}});
 window.addEventListener('pagehide',stopCamera);
+window.addEventListener('aradvanture:native-pause',()=>{if(scanMode){stopCamera();render();toast(t('Camera stopped. Resume when ready.','Kamera je ugasena. Nastavi kada zelis.'));}});
 setInterval(()=>{for(const clock of document.querySelectorAll('[data-clock]'))clock.textContent=formatTime(elapsed(run));},500);
 render();
 if(location.search){const h=resolveHunt(location.href,HUNTS);if(h)chooseHunt(h.code);else toast(t('This hunt link is invalid or unavailable. Enter its six-digit code.','Link potrage nije ispravan ili nije dostupan. Unesi šestocifreni kod.'));}
